@@ -252,7 +252,7 @@ export default function Hero() {
 
             {/* Isolated Person Image */}
             <img 
-              src="/prf-2.jpeg" 
+              src="/profpic.jpeg" 
               alt="Fathima Majdha" 
               className="h-full w-auto;  object-contain select-none drop-shadow-[0_15px_35px_rgba(249,115,22,0.25)] filter brightness-95 group-hover:brightness-105 group-hover:scale-102 transition-all duration-300" 
             />
