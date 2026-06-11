@@ -261,8 +261,8 @@ export default function Hero() {
             <div className="absolute bottom-4 left-1/2 -translate-x-1/2 p-4 rounded-2xl glass-panel border border-white/10 shadow-xl backdrop-blur-md w-[85%] text-left group-hover:border-orange-500/30 transition-all duration-300">
               <div className="flex items-center gap-2">
                 <span className="relative flex h-3 w-3">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                  <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-200 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-3 w-3 bg-orange-200"></span>
                 </span>
                 <p className="text-xs font-bold text-white tracking-wide">Fathima Majdha</p>
               </div>
