@@ -31,7 +31,7 @@ export default function Contact() {
             viewport={{ once: true }}
             className="text-4xl md:text-6xl font-black tracking-tight"
           >
-            Get In <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-500">Touch</span>
+            Get In <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-200 to-amber-100">Touch</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0 }}
@@ -46,7 +46,7 @@ export default function Contact() {
             initial={{ width: 0 }}
             whileInView={{ width: 80 }}
             viewport={{ once: true }}
-            className="h-1 bg-gradient-to-r from-orange-500 to-amber-500 mx-auto mt-4 rounded-full"
+            className="h-1 bg-gradient-to-r from-orange-200 to-amber-00 mx-auto mt-4 rounded-full"
           />
         </div>
 
@@ -55,10 +55,10 @@ export default function Contact() {
           <div className="lg:col-span-5 flex flex-col justify-between space-y-8">
             <div className="space-y-6 text-left">
               <h3 className="text-2xl md:text-3xl font-black text-white leading-tight">
-                Let's Build Something <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-500">Great</span> Together
+                Let's Build Something <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-200 to-amber-100">Great</span> Together
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed max-w-sm">
-                I'm currently open to full-time roles, contracts, and exciting collaborative freelance opportunities. Reach out via form or direct channels.
+                I'm currently open to full-time roles and exciting  freelance opportunities. Reach out via form or email, and let's discuss how we can collaborate on your next project!
               </p>
             </div>
 
@@ -70,12 +70,12 @@ export default function Contact() {
                 whileHover={{ scale: 1.02 }}
                 className="flex items-center gap-5 p-6 rounded-2xl glass-panel border border-white/5 hover:border-orange-500/20 shadow-lg group text-left"
               >
-                <div className="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center text-orange-400 group-hover:scale-110 transition-transform duration-300">
+                <div className="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center text-orange-100 group-hover:scale-110 transition-transform duration-300">
                   <Mail size={22} />
                 </div>
                 <div>
                   <p className="text-[10px] text-gray-400 font-bold uppercase tracking-wider">Email Me</p>
-                  <p className="text-sm md:text-base font-extrabold text-white mt-0.5 group-hover:text-orange-400 transition-colors">
+                  <p className="text-sm md:text-base font-extrabold text-white mt-0.5 group-hover:text-orange-100 transition-colors">
                     majdhafathima18@gmail.com
                   </p>
                 </div>
@@ -87,12 +87,12 @@ export default function Contact() {
                 whileHover={{ scale: 1.02 }}
                 className="flex items-center gap-5 p-6 rounded-2xl glass-panel border border-white/5 hover:border-orange-500/20 shadow-lg group text-left"
               >
-                <div className="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-400 group-hover:scale-110 transition-transform duration-300">
+                <div className="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-100 group-hover:scale-110 transition-transform duration-300">
                   <Phone size={22} />
                 </div>
                 <div>
                   <p className="text-[10px] text-gray-400 font-bold uppercase tracking-wider">Call Me</p>
-                  <p className="text-sm md:text-base font-extrabold text-white mt-0.5 group-hover:text-amber-400 transition-colors">
+                  <p className="text-sm md:text-base font-extrabold text-white mt-0.5 group-hover:text-amber-100 transition-colors">
                     +91 8281304925
                   </p>
                 </div>
@@ -263,7 +263,7 @@ export default function Contact() {
                     <button
                       type="submit"
                       disabled={status === 'sending'}
-                      className="w-full py-4 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white rounded-xl font-bold text-sm shadow-md shadow-orange-500/10 hover:shadow-orange-500/25 transition-all active:scale-95 duration-200 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+                      className="w-full py-4 bg-gradient-to-r from-orange-200 to-amber-00 hover:from-orange-100 hover:to-amber-00 text-white rounded-xl font-bold text-sm shadow-md shadow-orange-200/10 hover:shadow-orange-100/25 transition-all active:scale-95 duration-200 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
                     >
                       {status === 'sending' ? (
                         <>

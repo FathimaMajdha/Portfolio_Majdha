@@ -6,7 +6,7 @@ import { ExternalLink, ShoppingBag, HeartPulse, Plane, CheckSquare, Github, Play
 const getCategoryIcon = (subtitle = "") => {
   const sub = subtitle.toLowerCase();
   if (sub.includes('commerce') || sub.includes('delivery')) {
-    return <ShoppingBag className="w-5 h-5 text-orange-400" />;
+    return <ShoppingBag className="w-5 h-5 text-orange-200" />;
   }
   if (sub.includes('health')) {
     return <HeartPulse className="w-5 h-5 text-rose-400" />;
@@ -14,7 +14,7 @@ const getCategoryIcon = (subtitle = "") => {
   if (sub.includes('booking') || sub.includes('flight')) {
     return <Plane className="w-5 h-5 text-sky-400" />;
   }
-  return <CheckSquare className="w-5 h-5 text-amber-400" />;
+  return <CheckSquare className="w-5 h-5 text-amber-200" />;
 };
 
 export default function ProjectCard({ project }) {
@@ -41,22 +41,22 @@ export default function ProjectCard({ project }) {
       className="group relative rounded-3xl p-6 md:p-8 glass-panel border border-white/5 hover:border-orange-500/20 shadow-xl overflow-hidden transition-all duration-300 bg-gradient-to-br from-white/[0.02] to-transparent"
     >
       {/* Background Hover Glow */}
-      <div className="absolute inset-0 bg-gradient-to-br from-orange-500/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-br from-orange-100/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
 
       {/* Decorative top right accent line */}
-      <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-orange-500/10 to-transparent rounded-bl-full opacity-50 pointer-events-none" />
+      <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-orange-200/10 to-transparent rounded-bl-full opacity-50 pointer-events-none" />
 
       {/* Header section */}
       <div className="flex justify-between items-start mb-4">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:bg-orange-500/10 group-hover:border-orange-500/20 transition-all duration-300">
+          <div className="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:bg-orange-100/10 group-hover:border-orange-200/20 transition-all duration-300">
             {getCategoryIcon(subtitle)}
           </div>
           <div>
-            <h3 className="text-2xl font-black text-white group-hover:text-orange-400 transition-colors duration-300">
+            <h3 className="text-2xl font-black text-white group-hover:text-orange-200 transition-colors duration-300">
               {title}
             </h3>
-            <p className="text-xs text-orange-400/90 font-bold uppercase tracking-wider mt-0.5">
+            <p className="text-xs text-orange-200/90 font-bold uppercase tracking-wider mt-0.5">
               {subtitle}
             </p>
           </div>
@@ -104,14 +104,14 @@ export default function ProjectCard({ project }) {
             onClick={handleVideoClick}
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
-            className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white rounded-xl font-bold text-xs transition-all shadow-md shadow-orange-500/10"
+            className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-r from-orange-200 to-amber-00 hover:from-orange-100 hover:to-amber-00 text-white rounded-xl font-bold text-xs transition-all shadow-md shadow-orange-200/10"
           >
             <Play size={16} />
             <span>Video Demo</span>
           </motion.button>
         )}
         
-        <div className="p-2.5 rounded-xl bg-white/5 border border-white/5 text-gray-400 group-hover:text-orange-400 group-hover:border-orange-500/20 transition-all duration-300">
+        <div className="p-2.5 rounded-xl bg-white/5 border border-white/5 text-gray-400 group-hover:text-orange-100 group-hover:border-orange-500/20 transition-all duration-300">
           <ExternalLink size={14} />
         </div>
       </div>

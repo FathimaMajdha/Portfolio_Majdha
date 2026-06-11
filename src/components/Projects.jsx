@@ -85,7 +85,7 @@ export default function Projects() {
             viewport={{ once: true }}
             className="text-4xl md:text-6xl font-black tracking-tight"
           >
-            Featured <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-500">Projects</span>
+            Featured <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-100 to-amber-200">Projects</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0 }}
@@ -100,7 +100,7 @@ export default function Projects() {
             initial={{ width: 0 }}
             whileInView={{ width: 80 }}
             viewport={{ once: true }}
-            className="h-1 bg-gradient-to-r from-orange-500 to-amber-500 mx-auto mt-4 rounded-full"
+            className="h-1 bg-gradient-to-r from-orange-100 to-amber-00 mx-auto mt-4 rounded-full"
           />
         </div>
 
@@ -119,7 +119,7 @@ export default function Projects() {
               {activeFilter === cat.id && (
                 <motion.span
                   layoutId="activeFilterBg"
-                  className="absolute inset-0 bg-gradient-to-r from-orange-500 to-amber-500 rounded-full -z-10 shadow-lg shadow-orange-500/20"
+                  className="absolute inset-0 bg-gradient-to-r from-orange-100 to-amber-00 rounded-full -z-10 shadow-lg shadow-orange-500/20"
                   transition={{ type: 'spring', stiffness: 300, damping: 25 }}
                 />
               )}

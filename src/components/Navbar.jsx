@@ -65,10 +65,10 @@ export default function Navbar() {
             onClick={(e) => handleLinkClick(e, 'home')}
             className="flex items-center gap-3 group"
           >
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-orange-500 to-amber-500 flex items-center justify-center shadow-lg shadow-orange-500/20 group-hover:shadow-orange-500/40 transition-all duration-300">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-orange-200 to-amber-00 flex items-center justify-center shadow-lg shadow-orange-100/20 group-hover:shadow-orange-200/40 transition-all duration-300">
               <span className="font-extrabold text-xl text-white tracking-wider">FM</span>
             </div>
-            <span className="font-bold text-lg hidden sm:block tracking-wide bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent group-hover:text-orange-400 transition-colors">
+            <span className="font-bold text-lg hidden sm:block tracking-wide bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent group-hover:text-orange-100 transition-colors">
               Fathima Majdha
             </span>
           </a>
@@ -92,7 +92,7 @@ export default function Navbar() {
                       transition={{ type: 'spring', stiffness: 380, damping: 30 }}
                     />
                   )}
-                  <span className={`relative z-10 ${isActive ? 'text-orange-400 font-semibold' : ''}`}>
+                  <span className={`relative z-10 ${isActive ? 'text-orange-200 font-semibold' : ''}`}>
                     {item}
                   </span>
                 </a>
@@ -105,10 +105,10 @@ export default function Navbar() {
             <a 
               href="#contact" 
               onClick={(e) => handleLinkClick(e, 'contact')}
-              className="relative inline-flex items-center gap-2 px-6 py-2.5 bg-gradient-to-r from-orange-500 to-amber-500 text-white rounded-full font-semibold text-sm shadow-md shadow-orange-500/25 hover:shadow-orange-500/40 transition-all hover:scale-105 active:scale-95 duration-300"
+              className="relative inline-flex items-center gap-2 px-6 py-2.5 bg-gradient-to-r from-orange-200 to-amber-00 text-white rounded-full font-semibold text-sm shadow-md shadow-orange-100/25 hover:shadow-orange-200 transition-all hover:scale-105 active:scale-95 duration-300"
             >
               <Sparkles size={14} className="animate-pulse" />
-              <span>Hire Me</span>
+              <span>Let's Connect</span>
             </a>
           </div>
 
@@ -146,7 +146,7 @@ export default function Navbar() {
             >
               <div>
                 <div className="flex justify-between items-center mb-10">
-                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-orange-500 to-amber-500 flex items-center justify-center">
+                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-orange-200 to-amber-00 flex items-center justify-center">
                     <span className="font-extrabold text-xl text-white">FM</span>
                   </div>
                   <button
@@ -171,7 +171,7 @@ export default function Navbar() {
                         onClick={(e) => handleLinkClick(e, item)}
                         className={`text-lg py-2 border-b border-white/5 transition-colors ${
                           isActive 
-                            ? 'text-orange-400 font-bold border-orange-500/20' 
+                            ? 'text-orange-200 font-bold border-orange-500/20' 
                             : 'text-gray-300 hover:text-white'
                         }`}
                       >
@@ -191,10 +191,10 @@ export default function Navbar() {
                 <a
                   href="#contact"
                   onClick={(e) => handleLinkClick(e, 'contact')}
-                  className="w-full py-4 text-center bg-gradient-to-r from-orange-500 to-amber-500 text-white rounded-2xl font-bold shadow-lg shadow-orange-500/20 flex items-center justify-center gap-2"
+                  className="w-full py-4 text-center bg-gradient-to-r from-orange-200 to-amber-00 text-white rounded-2xl font-bold shadow-lg shadow-orange-100/20 flex items-center justify-center gap-2"
                 >
                   <Sparkles size={18} />
-                  <span>Hire Me</span>
+                  <span>Let's Connect</span>
                 </a>
               </motion.div>
             </motion.div>

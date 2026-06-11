@@ -60,13 +60,13 @@ export default function About() {
             viewport={{ once: true, margin: "-100px" }}
             className="text-4xl md:text-6xl font-black tracking-tight"
           >
-            About <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-500">Me</span>
+            About <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-100 to-amber-200">Me</span>
           </motion.h2>
           <motion.div 
             initial={{ width: 0 }}
             whileInView={{ width: 80 }}
             viewport={{ once: true }}
-            className="h-1 bg-gradient-to-r from-orange-500 to-amber-500 mx-auto mt-4 rounded-full"
+            className="h-1 bg-gradient-to-r from-orange-100 to-amber-00 mx-auto mt-4 rounded-full"
           />
         </div>
 
@@ -86,24 +86,24 @@ export default function About() {
             </motion.h3>
 
             <motion.p variants={itemVariants} className="text-gray-300 leading-relaxed text-base sm:text-lg">
-              I am a passionate Full Stack Developer specializing in building scalable web applications with <strong className="text-orange-400 font-semibold">React.js</strong> on the frontend and <strong className="text-orange-400 font-semibold">.NET (C#)</strong> on the backend. My design philosophy is rooted in clean, modular architecture and highly optimized user experiences.
+              I am a passionate Full Stack Developer specializing in building scalable web applications with <strong className="text-orange-200 font-semibold">React.js</strong> on the frontend and <strong className="text-orange-200 font-semibold">.NET (C#)</strong> on the backend. My design philosophy is rooted in clean, modular architecture and highly optimized user experiences.
             </motion.p>
 
             {/* Timeline Element */}
-            <motion.div variants={itemVariants} className="relative pl-6 border-l-2 border-orange-500/30 space-y-8 mt-6">
+            <motion.div variants={itemVariants} className="relative pl-6 border-l-2  space-y-8 mt-6">
               
               {/* Event 1 */}
               <div className="relative">
                 {/* Dot */}
-                <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-[#030014] border-2 border-orange-500 flex items-center justify-center">
-                  <div className="w-1.5 h-1.5 rounded-full bg-orange-400" />
+                <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-[#030014] border-2 border-orange-100 flex items-center justify-center">
+                  <div className="w-1.5 h-1.5 rounded-full bg-orange-100" />
                 </div>
                 <div>
-                  <span className="text-xs font-bold text-orange-400 bg-orange-500/10 px-2 py-0.5 rounded-md">
+                  <span className="text-xs font-bold text-orange-100 bg-orange-300/10 px-2 py-0.5 rounded-md">
                     2024 - Present
                   </span>
                   <h4 className="text-lg font-bold text-white mt-1.5 flex items-center gap-2">
-                    <BookOpen size={16} className="text-amber-500" />
+                    <BookOpen size={16} className="text-amber-100" />
                     Bridgeon Skillversity, Kerala
                   </h4>
                   <p className="text-sm text-gray-400 font-semibold mt-0.5">Full Stack Development Specialization</p>
@@ -116,15 +116,15 @@ export default function About() {
               {/* Event 2 */}
               <div className="relative">
                 {/* Dot */}
-                <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-[#030014] border-2 border-amber-500 flex items-center justify-center">
-                  <div className="w-1.5 h-1.5 rounded-full bg-amber-400" />
+                <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-[#030014] border-2 border-amber-100 flex items-center justify-center">
+                  <div className="w-1.5 h-1.5 rounded-full bg-amber-100" />
                 </div>
                 <div>
-                  <span className="text-xs font-bold text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded-md">
+                  <span className="text-xs font-bold text-amber-100 bg-amber-200/10 px-2 py-0.5 rounded-md">
                     Milestones
                   </span>
                   <h4 className="text-lg font-bold text-white mt-1.5 flex items-center gap-2">
-                    <Award size={16} className="text-orange-500" />
+                    <Award size={16} className="text-orange-200" />
                     Core Engineering Stats
                   </h4>
                   <p className="text-sm text-gray-300 mt-2">
@@ -134,7 +134,7 @@ export default function About() {
               </div>
             </motion.div>
 
-            <motion.p variants={itemVariants} className="text-orange-400 font-bold tracking-wide italic mt-6 border-l-4 border-orange-500 pl-4 bg-orange-500/5 py-2.5 rounded-r-xl">
+            <motion.p variants={itemVariants} className="text-orange-200 font-bold tracking-wide italic mt-6 border-l-4 border-orange-100 pl-4 bg-orange-200/5 py-2.5 rounded-r-xl">
               "Always eager to learn, solve complex engineering problems, and deliver high-performance applications that exceed client expectations."
             </motion.p>
           </motion.div>
@@ -150,13 +150,13 @@ export default function About() {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true, margin: "-100px" }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className="p-5 rounded-2xl glass-panel border border-white/5 hover:border-orange-500/20 shadow-lg flex gap-4 transition-all duration-300 hover:scale-[1.02] hover:bg-white/5 group"
+                  className="p-5 rounded-2xl glass-panel border border-white/5 hover:border-orange-200/20 shadow-lg flex gap-4 transition-all duration-300 hover:scale-[1.02] hover:bg-white/5 group"
                 >
-                  <div className="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center text-orange-400 group-hover:scale-110 transition-transform duration-300 flex-shrink-0">
+                  <div className="w-12 h-12 rounded-xl bg-orange-200/10 flex items-center justify-center text-orange-200 group-hover:scale-110 transition-transform duration-300 flex-shrink-0">
                     <Icon size={22} />
                   </div>
                   <div>
-                    <h4 className="font-extrabold text-white text-base group-hover:text-orange-400 transition-colors">
+                    <h4 className="font-extrabold text-white text-base group-hover:text-orange-200 transition-colors">
                       {item.title}
                     </h4>
                     <p className="text-xs text-gray-400 mt-1 leading-relaxed">

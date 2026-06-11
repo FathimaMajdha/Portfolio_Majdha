@@ -8,7 +8,7 @@ const skillCategories = [
     title: "Backend Development",
     color: "from-orange-500/10 to-amber-500/5",
     borderColor: "group-hover:border-orange-500/30",
-    iconColor: "text-orange-400 bg-orange-500/10",
+    iconColor: "text-orange-200 bg-orange-100/10",
     skills: ["C#", "ASP.NET Core Web API", "ASP.NET MVC", "RESTful APIs", "Entity Framework Core", "Dapper", "LINQ", "ADO.NET", "SignalR", "Serilog", "Clean Architecture", "JWT Authentication", "Unit Testing"]
   },
   {
@@ -81,7 +81,7 @@ export default function Skills() {
             viewport={{ once: true }}
             className="text-4xl md:text-6xl font-black tracking-tight"
           >
-            Technical <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-500">Expertise</span>
+            Technical <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-200 to-amber-100">Expertise</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0 }}
@@ -96,7 +96,7 @@ export default function Skills() {
             initial={{ width: 0 }}
             whileInView={{ width: 80 }}
             viewport={{ once: true }}
-            className="h-1 bg-gradient-to-r from-orange-500 to-amber-500 mx-auto mt-4 rounded-full"
+            className="h-1 bg-gradient-to-r from-orange-200 to-amber-00 mx-auto mt-4 rounded-full"
           />
         </div>
 

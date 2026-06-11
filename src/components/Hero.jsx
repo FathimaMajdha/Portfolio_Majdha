@@ -44,7 +44,7 @@ const StatCounter = ({ value, label }) => {
 
   return (
     <div ref={ref} className="flex flex-col min-w-[100px]">
-      <span className="text-4xl md:text-5xl font-black bg-gradient-to-r from-orange-400 via-amber-500 to-orange-500 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(249,115,22,0.15)]">
+      <span className="text-4xl md:text-5xl font-black bg-gradient-to-r from-orange-200 via-amber-00 to-orange-00 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(249,115,22,0.15)]">
         {count}{suffix}
       </span>
       <span className="text-xs text-gray-400 mt-1 uppercase tracking-wider font-bold">
@@ -80,11 +80,10 @@ export default function Hero() {
   }, []);
 
   const stats = [
+    { value: '4+', label: 'Projects' },
     { value: '120+', label: 'Stored Procedures' },
     { value: '100+', label: 'REST APIs' },
-    { value: '1500+', label: 'GitHub Commits' },
-    { value: '4+', label: 'Projects' },
-    { value: '130+', label: 'LeetCode Solved' },
+    { value: '1500+', label: 'GitHub Commits' }  
   ];
 
   const containerVariants = {
@@ -137,14 +136,14 @@ export default function Hero() {
           className="lg:col-span-7 space-y-8 text-left"
         >
           <motion.div variants={itemVariants} className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 backdrop-blur-md">
-            <Sparkles className="text-orange-400 w-4 h-4 animate-spin-slow" />
-            <span className="text-xs font-semibold text-orange-300 tracking-wider uppercase">Open for Opportunities</span>
+            <Sparkles className="text-orange-100 w-4 h-4 animate-spin-slow" />
+            <span className="text-xs font-semibold text-orange-200 tracking-wider uppercase">Open for Opportunities</span>
           </motion.div>
 
-          <motion.div variants={itemVariants} className="space-y-4">
-            <h1 className="text-4xl sm:text-5xl lg:text-7xl font-black tracking-tight leading-[1.05]">
+          <motion.div variants={itemVariants} className="space-y-4 mt-7">
+            <h1 className="text-2xl sm:text-3xl lg:text-6xl font-black tracking-tight leading-[1.05]">
               I BUILD <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-amber-500 to-orange-500 drop-shadow-[0_0_30px_rgba(249,115,22,0.2)]">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-200 via-amber-00 to-orange-200 drop-shadow-[0_0_30px_rgba(249,115,22,0.2)]">
                 DIGITAL EXPERIENCES
               </span>
             </h1>
@@ -162,17 +161,12 @@ export default function Hero() {
           <motion.div variants={itemVariants} className="flex flex-wrap gap-4 pt-2">
             <a 
               href="#projects" 
-              className="px-8 py-4 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white rounded-2xl font-bold shadow-lg shadow-orange-500/20 hover:shadow-orange-500/35 transition-all hover:scale-[1.03] active:scale-95 duration-300 flex items-center gap-3 group"
+              className="px-8 py-4 bg-gradient-to-r from-orange-200 to-amber-00 hover:from-orange-100 hover:to-amber-00 text-white rounded-2xl font-bold shadow-lg shadow-orange-500/20 hover:shadow-orange-500/35 transition-all hover:scale-[1.03] active:scale-95 duration-300 flex items-center gap-3 group"
             >
               <span>Explore My Work</span>
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1.5 transition-transform" />
             </a>
-            <a 
-              href="#contact" 
-              className="px-8 py-4 bg-white/5 hover:bg-white/10 text-white border border-white/10 hover:border-white/20 rounded-2xl font-bold backdrop-blur-md transition-all hover:scale-[1.03] active:scale-95 duration-300"
-            >
-              Let's Connect
-            </a>
+            
           </motion.div>
 
           {/* Stats grid */}
@@ -194,19 +188,19 @@ export default function Hero() {
           className="lg:col-span-5 relative flex justify-center lg:justify-end min-h-[460px] items-center"
         >
           {/* Orbital background orbits */}
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 sm:w-96 sm:h-96 z-0">
-            <div className="absolute inset-0 border-2 border-dashed border-orange-500/10 rounded-full animate-[spin_50s_linear_infinite]" />
-            <div className="absolute inset-4 border border-white/5 rounded-full animate-[spin_30s_linear_infinite_reverse]" />
-            <div className="absolute inset-12 border border-orange-500/5 rounded-full animate-[spin_20s_linear_infinite]" />
-          </div>
+          {/* <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 sm:w-96 sm:h-96 z-0">
+            <div className="absolute inset-0 border-2 border-dashed border-orange-200 rounded-full animate-[spin_50s_linear_infinite]" />
+            <div className="absolute inset-4 border border-orange-100 rounded-full animate-[spin_30s_linear_infinite_reverse]" />
+            <div className="absolute inset-12 border border-orange-00 rounded-full animate-[spin_20s_linear_infinite]" />
+          </div> */}
 
           {/* Floating Technology Badges */}
           <motion.div 
             animate={{ y: [0, -10, 0] }}
             transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
-            className="absolute top-110 left-6 sm:left-46 z-30 p-3 rounded-2xl glass-panel flex items-center gap-3 border border-orange-500/20 shadow-xl shadow-black/40"
+            className="absolute top-99 left-24 sm:left-46 z-30 p-3 rounded-2xl glass-panel flex items-center gap-3 border border-orange-500/20 shadow-xl shadow-black/40"
           >
-            <div className="w-8 h-8 rounded-lg bg-orange-500/10 flex items-center justify-center text-orange-400">
+            <div className="w-8 h-8 rounded-lg bg-orange-500/10 flex items-center justify-center text-orange-100">
               <Code size={18} />
             </div>
             <div className="text-left">
@@ -218,9 +212,9 @@ export default function Hero() {
           <motion.div 
             animate={{ y: [0, 10, 0] }}
             transition={{ repeat: Infinity, duration: 5, ease: "easeInOut", delay: 0.5 }}
-            className="absolute top-105 left-6 sm:left-96 z-30 p-3 rounded-2xl glass-panel flex items-center gap-3 border border-amber-500/20 shadow-xl shadow-black/40"
+            className="absolute top-97 left-85 sm:left-96 z-30 p-3 rounded-2xl glass-panel flex items-center gap-3 border border-amber-500/20 shadow-xl shadow-black/40"
           >
-            <div className="w-8 h-8 rounded-lg bg-amber-500/10 flex items-center justify-center text-amber-400">
+            <div className="w-8 h-8 rounded-lg bg-amber-500/10 flex items-center justify-center text-amber-100">
               <Database size={18} />
             </div>
             <div className="text-left">
@@ -230,7 +224,7 @@ export default function Hero() {
           </motion.div>
 
           {/* Glowing background ring */}
-          <div className="absolute w-[290px] h-[430px] rounded-3xl bg-gradient-to-br from-orange-500 to-amber-500 opacity-20 blur-2xl z-10" />
+          <div className="absolute w-[290px] h-[430px] rounded-3xl bg-gradient-to-br from-orange-200 to-amber-00 opacity-20 blur-2xl z-10" />
 
           {/* Floating Transparent Profile Presentation */}
           <motion.div 
@@ -251,14 +245,16 @@ export default function Hero() {
             <div className="absolute top-1/2 left-1/2   -translate-x-1/2 -translate-y-1/2 w-56 h-56 sm:w-64 sm:h-64 rounded-full border border-orange-500/20 bg-orange-500/[0.02] shadow-[0_0_50px_rgba(249,115,22,0.05)] -z-10 animate-[pulse_3s_ease-in-out_infinite]" />
 
             {/* Isolated Person Image */}
-            <img 
-              src="/profpic.jpeg" 
-              alt="Fathima Majdha" 
-              className="h-full w-auto;  object-contain select-none drop-shadow-[0_15px_35px_rgba(249,115,22,0.25)] filter brightness-95 group-hover:brightness-105 group-hover:scale-102 transition-all duration-300" 
-            />
-
+<img 
+  src="/professionalpic.jpeg" 
+  alt="Fathima Majdha" 
+  className="h-full w-auto object-contain select-none    drop-shadow-[0_15px_35px_rgba(249,115,22,0.25)] 
+             filter brightness-95 
+             group-hover:brightness-105 group-hover:scale-102 
+             transition-all duration-300" 
+/>
             {/* Minimal floating name tag */}
-            <div className="absolute bottom-4 left-1/2 -translate-x-1/2 p-4 rounded-2xl glass-panel border border-white/10 shadow-xl backdrop-blur-md w-[85%] text-left group-hover:border-orange-500/30 transition-all duration-300">
+            <div className="absolute bottom-18 left-1/2 -translate-x-1/2 p-4 rounded-2xl glass-panel border border-white/10 shadow-xl backdrop-blur-md w-[85%] text-left group-hover:border-orange-500/30 transition-all duration-300">
               <div className="flex items-center gap-2">
                 <span className="relative flex h-3 w-3">
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-200 opacity-75"></span>
@@ -266,7 +262,7 @@ export default function Hero() {
                 </span>
                 <p className="text-xs font-bold text-white tracking-wide">Fathima Majdha</p>
               </div>
-              <p className="text-orange-400 font-extrabold text-[10px] mt-0.5 uppercase tracking-wider">Full Stack Developer</p>
+              <p className="text-orange-200 font-extrabold text-[10px] mt-0.5 uppercase tracking-wider">Full Stack Developer</p>
             </div>
           </motion.div>
         </motion.div>
@@ -279,7 +275,7 @@ export default function Hero() {
           animate={{ y: [0, 8, 0] }}
           transition={{ repeat: Infinity, duration: 2, ease: "easeInOut" }}
         >
-          <ChevronDown className="w-5 h-5 text-orange-400" />
+          <ChevronDown className="w-5 h-5 text-orange-200" />
         </motion.div>
       </div>
     </section>

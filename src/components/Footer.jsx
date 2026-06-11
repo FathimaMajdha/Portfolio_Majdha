@@ -16,7 +16,7 @@ export default function Footer() {
         {/* Logo and Tagline */}
         <div className="flex flex-col items-center sm:items-start text-center sm:text-left gap-1.5">
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-orange-500 to-amber-500 flex items-center justify-center">
+            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-orange-200 to-amber-00 flex items-center justify-center">
               <span className="font-extrabold text-sm text-white">FM</span>
             </div>
             <span className="font-bold text-sm tracking-wide text-white">Fathima Majdha</span>
