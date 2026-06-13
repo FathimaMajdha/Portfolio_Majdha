@@ -5,9 +5,8 @@ import { X, Code, ExternalLink, CheckCircle2 } from 'lucide-react';
 export default function ProjectModal({ project, onClose }) {
   if (!project) return null;
 
-  const { title, subtitle, description, tech, features, videoUrl, githubUrl } = project;
+  const { title, subtitle, description, tech, features, liveDemoUrl, githubUrl } = project;
 
-  // Prevent background scrolling when modal is open
   useEffect(() => {
     document.body.style.overflow = 'hidden';
     return () => {
@@ -15,30 +14,15 @@ export default function ProjectModal({ project, onClose }) {
     };
   }, []);
 
-  const backdropVariants = {
-    hidden: { opacity: 0 },
-    visible: { opacity: 1 }
-  };
-
+  const backdropVariants = { hidden: { opacity: 0 }, visible: { opacity: 1 } };
   const modalVariants = {
     hidden: { opacity: 0, scale: 0.9, y: 20 },
-    visible: { 
-      opacity: 1, 
-      scale: 1, 
-      y: 0,
-      transition: { type: 'spring', duration: 0.5 }
-    },
-    exit: { 
-      opacity: 0, 
-      scale: 0.9, 
-      y: 20,
-      transition: { duration: 0.3 }
-    }
+    visible: { opacity: 1, scale: 1, y: 0, transition: { type: 'spring', duration: 0.5 } },
+    exit: { opacity: 0, scale: 0.9, y: 20, transition: { duration: 0.3 } }
   };
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
-      {/* Backdrop */}
       <motion.div
         variants={backdropVariants}
         initial="hidden"
@@ -48,7 +32,6 @@ export default function ProjectModal({ project, onClose }) {
         className="fixed inset-0 bg-black/80 backdrop-blur-md"
       />
 
-      {/* Modal Container */}
       <motion.div
         variants={modalVariants}
         initial="hidden"
@@ -73,24 +56,24 @@ export default function ProjectModal({ project, onClose }) {
 
         {/* Content Body */}
         <div className="p-6 md:p-8 space-y-8 flex-1">
-          {/* Video Player */}
-          {videoUrl && (
-            <div className="relative rounded-2xl overflow-hidden border border-white/5 bg-black/40 aspect-video shadow-lg group">
-              <video
-                controls
-                autoPlay
-                className="w-full h-full object-contain"
-                poster="/favicon.svg"
+          {/* Live Demo Button (Prominent) */}
+          {liveDemoUrl && (
+            <div className="flex justify-center">
+              <a
+                href={liveDemoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-orange-100 to-amber-00 hover:from-orange-200 hover:to-amber-00 text-white rounded-2xl font-bold text-lg shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 transition-all hover:scale-105 active:scale-95"
               >
-                <source src={videoUrl} type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
+                <Play size={24} />
+                View Live Demo
+                <ExternalLink size={20} />
+              </a>
             </div>
           )}
 
           {/* Details Grid */}
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pt-4">
-            {/* Description & Features (7 Columns) */}
             <div className="md:col-span-7 space-y-6">
               <div>
                 <h4 className="text-xs text-gray-400 uppercase tracking-widest font-black mb-3">Project Overview</h4>
@@ -112,7 +95,7 @@ export default function ProjectModal({ project, onClose }) {
               )}
             </div>
 
-            {/* Tech Stack & Metadata (5 Columns) */}
+            {/* Tech Stack */}
             <div className="md:col-span-5 space-y-6 md:pl-6 md:border-l border-white/5">
               <div>
                 <h4 className="text-xs text-gray-400 uppercase tracking-widest font-black mb-4">Tech Stack & Tools</h4>
@@ -127,36 +110,21 @@ export default function ProjectModal({ project, onClose }) {
                   ))}
                 </div>
               </div>
-
-              <div className="pt-6 border-t border-white/5 space-y-2.5">
-                <div className="flex justify-between text-xs">
-                  <span className="text-gray-400 font-bold uppercase tracking-wider">Type</span>
-                  <span className="text-gray-200 font-semibold">Full Stack Application</span>
-                </div>
-                <div className="flex justify-between text-xs">
-                  <span className="text-gray-400 font-bold uppercase tracking-wider">Architecture</span>
-                  <span className="text-gray-200 font-semibold">Clean / Generic Repo Pattern</span>
-                </div>
-                <div className="flex justify-between text-xs">
-                  <span className="text-gray-400 font-bold uppercase tracking-wider">Integration</span>
-                  <span className="text-gray-200 font-semibold">Secure RESTful APIs</span>
-                </div>
-              </div>
             </div>
           </div>
         </div>
 
-        {/* Footer Code CTA */}
+        {/* Footer */}
         <div className="p-6 md:p-8 border-t border-white/5 bg-[#09062b]/30 flex justify-center sm:justify-end">
           {githubUrl && (
             <a
               href={githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 px-6 py-3.5 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white rounded-2xl font-bold text-sm shadow-md shadow-orange-500/10 hover:shadow-orange-500/25 transition-all hover:scale-[1.02] active:scale-95 duration-200"
+              className="inline-flex items-center gap-2.5 px-6 py-3.5 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white rounded-2xl font-bold text-sm shadow-md shadow-orange-500/10 hover:shadow-orange-500/25 transition-all hover:scale-[1.02]"
             >
               <Code size={18} />
-              <span>View Source Code on GitHub</span>
+              View Source Code on GitHub
               <ExternalLink size={16} />
             </a>
           )}

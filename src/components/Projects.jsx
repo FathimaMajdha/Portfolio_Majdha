@@ -3,23 +3,25 @@ import { motion, AnimatePresence } from 'framer-motion';
 import ProjectCard from './ProjectCard';
 
 const projects = [
+  
   {
     title: "Dealsy",
     subtitle: "Multi-Vendor E-commerce Platform",
     description: "Built a complete multi-vendor marketplace serving multiple sellers and thousands of products with real-time notifications, secure payment methods, and live chats.",
     tech: ["React.js", "ASP.NET Core", "SignalR", "Razorpay", "JWT"],
     features: ["Multi-vendor architecture", "Real-time notifications & chat", "Secure payment gateway", "Role-based access control", "Product catalogs management"],
-    videoUrl: "https://youtu.be/your-dealsy-demo", // Replace with actual YouTube or video link
+    liveDemoUrl: "https://front-end-dealsy1.vercel.app/",   // ← Replace with real link
     githubUrl: "https://github.com/DealsyProject/Front-end",
     category: "ecommerce"
   },
+  
   {
     title: "MediPulse",
     subtitle: "Healthcare Management Platform",
     description: "A secure and scalable hospital management system for patient records, appointments schedules, billing and logs control.",
     tech: ["React.js", "ASP.NET Core", "SQL Server", "JWT"],
     features: ["Patient data management", "Appointment scheduling", "Secure authentication", "Data encryption", "E-prescriptions log"],
-    videoUrl: "https://youtu.be/your-medipulse-demo",
+    liveDemoUrl: "https://medi-pulse-front-end.vercel.app/",
     githubUrl: "https://github.com/FathimaMajdha/MediPulse-FrontEnd",
     category: "management"
   },
@@ -29,7 +31,7 @@ const projects = [
     description: "Developed a full-stack travel platform with smart filters search, real-time availability checking, and a seamless checkout process.",
     tech: ["React.js", "Redux", "ASP.NET Core", "Dapper", "Razorpay"],
     features: ["Advanced search & filters", "Real-time availability", "Payment integration", "Google Maps integration", "User bookings dashboard"],
-    videoUrl: "https://youtu.be/your-bookingway-demo",
+    liveDemoUrl: "https://bookingway.vercel.app/",
     githubUrl: "https://github.com/FathimaMajdha/BookingWay",
     category: "management"
   },
@@ -39,7 +41,7 @@ const projects = [
     description: "A full-stack e-commerce platform for pet food and supplies delivery. Allows customers to browse products, manage carts, place orders, and track deliveries with a smooth and responsive interface.",
     tech: ["React.js", "ASP.NET Core", "SQL Server", "Tailwind CSS", "JWT", "Razorpay"],
     features: ["Product browsing and search with filters", "Shopping cart and wishlist functionality", "Secure user authentication & authorization", "Razorpay payment integration", "Order placement & tracking"],
-    videoUrl: "https://youtu.be/your-petsfood-demo",
+    liveDemoUrl: "https://pets-food-ten.vercel.app/",
     githubUrl: "https://github.com/FathimaMajdha/Pets",
     category: "ecommerce"
   },
@@ -49,7 +51,7 @@ const projects = [
     description: "A modern and intuitive habit tracking platform that helps users build and maintain positive habits. Features streak tracking, progress calendar visualization, and daily updates.",
     tech: ["React.js", "ASP.NET Core", "SQL Server", "Tailwind CSS", "JWT", "Chart.js", "SignalR"],
     features: ["Add, edit, and manage habits", "Track streaks with calendar heatmaps", "Real-time progress dashboard with Chart.js", "Secure JWT authentication & roles", "Daily habit reminders via SignalR"],
-    videoUrl: "https://youtu.be/your-habitnow-demo",
+    liveDemoUrl: "https://habit-now-six.vercel.app/",
     githubUrl: "https://github.com/FathimaMajdha/HabitNow",
     category: "utilities"
   }
